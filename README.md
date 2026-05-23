@@ -1,4 +1,4 @@
-# Dark Foundry Themes
+# Dark Foundry Theme
 
 A curated dark theme collection with aurora, graphite and sakura-inspired palettes.
 
